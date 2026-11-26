@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Ouss 👋</h1>
+<h3 align="center">Full-Stack Developer · Founder of NextDigits</h3>
+<p align="center">I build web apps, Shopify storefronts, CRM and automation systems, and SaaS products.</p>
 
-<!--
-**hmweb77/hmweb77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 What I do
+- **Web applications & SaaS** for client businesses
+- **E-commerce**: Shopify storefronts
+- **Automation & CRM** with n8n
 
-Here are some ideas to get you started:
+### 🛠 Tech stack
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎥 Beyond code
+I run **Finance Bdarija**, a YouTube channel about finance and e-commerce (~320K subscribers).
+
+📍 Casablanca · Working across Morocco, Portugal and Europe
+🌐 [nextdigits.ma](https://nextdigits.ma) · French, Darija, English
